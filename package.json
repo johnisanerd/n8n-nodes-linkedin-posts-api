@@ -1,6 +1,6 @@
 {
 	"name": "n8n-nodes-linkedin-posts-api",
-	"version": "0.1.1",
+	"version": "0.1.2",
 	"description": "Collect public LinkedIn posts from profile URLs or specific post URLs, with text, reactions, comments, shares, media, and author details. Apify-backed n8n community node, pay-per-result, and usable as an AI agent tool.",
 	"keywords": [
 		"n8n-community-node-package",
